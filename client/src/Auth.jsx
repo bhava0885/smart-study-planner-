@@ -32,7 +32,7 @@ function Auth({ onLogin }) {
     setLoading(true);
 
     try {
-      const endpoint = isRegister ? "register" : "login";
+      const endpoint = isRegister ? "auth/register" : "auth/login";
 
       const requestBody = isRegister
         ? {
