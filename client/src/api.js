@@ -1,6 +1,6 @@
 
-const API_URL = "http://localhost:5000/api";
 
+const API_URL = "https://smart-study-planner-1-q2yt.onrender.com/api";
 const getHeaders = () => {
   const token = localStorage.getItem("studyToken");
 
